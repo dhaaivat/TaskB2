@@ -1,0 +1,19 @@
+{
+  "propertyId": "dhaaivat_home",
+  "note": "Room assignment is given by the person who took the photos, not inferred by the model. 8 of 13 photos used (brief: 6-8); left out: IMG_1031, 1035, 1037, 1039, 1041.",
+  "rooms": [
+    { "roomId": "living", "name": "Living room", "type": "living" },
+    { "roomId": "study", "name": "Bedroom / study", "type": "bedroom" },
+    { "roomId": "bedroom2", "name": "Bedroom 2", "type": "bedroom" }
+  ],
+  "photos": [
+    { "photoId": "IMG_1030", "file": "IMG_1030.JPG", "roomId": "living" },
+    { "photoId": "IMG_1032", "file": "IMG_1032.JPG", "roomId": "living" },
+    { "photoId": "IMG_1033", "file": "IMG_1033.JPG", "roomId": "living" },
+    { "photoId": "IMG_1036", "file": "IMG_1036.JPG", "roomId": "study" },
+    { "photoId": "IMG_1038", "file": "IMG_1038.JPG", "roomId": "study" },
+    { "photoId": "IMG_1040", "file": "IMG_1040.JPG", "roomId": "bedroom2" },
+    { "photoId": "IMG_1042", "file": "IMG_1042.JPG", "roomId": "bedroom2" },
+    { "photoId": "IMG_1043", "file": "IMG_1043.JPG", "roomId": "bedroom2" }
+  ]
+}

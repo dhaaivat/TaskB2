@@ -1,0 +1,1004 @@
+{
+ "model": "ultralytics yolov8l.pt (COCO-pretrained)",
+ "minConfidence": 0.05,
+ "generatedAt": "2026-12-05T11:44:08+00:00",
+ "bboxFormat": "x1,y1,x2,y2 in pixels",
+ "photos": [
+  {
+   "photoId": "IMG_1030",
+   "width": 5712,
+   "height": 4284,
+   "detections": [
+    {
+     "class": "tv",
+     "confidence": 0.914,
+     "bbox": [
+      2026,
+      1708,
+      3602,
+      2608
+     ]
+    },
+    {
+     "class": "laptop",
+     "confidence": 0.6801,
+     "bbox": [
+      3320,
+      2771,
+      3858,
+      2951
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.3747,
+     "bbox": [
+      5143,
+      1940,
+      5223,
+      2127
+     ]
+    },
+    {
+     "class": "handbag",
+     "confidence": 0.2485,
+     "bbox": [
+      4989,
+      1868,
+      5711,
+      2130
+     ]
+    },
+    {
+     "class": "backpack",
+     "confidence": 0.1636,
+     "bbox": [
+      4982,
+      1866,
+      5711,
+      2133
+     ]
+    },
+    {
+     "class": "mouse",
+     "confidence": 0.1193,
+     "bbox": [
+      3206,
+      3223,
+      3359,
+      3317
+     ]
+    },
+    {
+     "class": "remote",
+     "confidence": 0.1113,
+     "bbox": [
+      2755,
+      2805,
+      2950,
+      2906
+     ]
+    }
+   ]
+  },
+  {
+   "photoId": "IMG_1032",
+   "width": 5712,
+   "height": 4284,
+   "detections": [
+    {
+     "class": "bed",
+     "confidence": 0.6531,
+     "bbox": [
+      8,
+      2017,
+      4541,
+      4278
+     ]
+    },
+    {
+     "class": "mouse",
+     "confidence": 0.0854,
+     "bbox": [
+      4799,
+      1841,
+      4954,
+      1914
+     ]
+    }
+   ]
+  },
+  {
+   "photoId": "IMG_1033",
+   "width": 5712,
+   "height": 4284,
+   "detections": [
+    {
+     "class": "bed",
+     "confidence": 0.6591,
+     "bbox": [
+      31,
+      2052,
+      5703,
+      4271
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.0957,
+     "bbox": [
+      5,
+      2700,
+      2848,
+      4281
+     ]
+    },
+    {
+     "class": "couch",
+     "confidence": 0.0907,
+     "bbox": [
+      5,
+      2695,
+      2832,
+      4280
+     ]
+    }
+   ]
+  },
+  {
+   "photoId": "IMG_1036",
+   "width": 5712,
+   "height": 4284,
+   "detections": [
+    {
+     "class": "laptop",
+     "confidence": 0.9038,
+     "bbox": [
+      3542,
+      3087,
+      5020,
+      4280
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.7958,
+     "bbox": [
+      3173,
+      3333,
+      3666,
+      4266
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.7425,
+     "bbox": [
+      1810,
+      2365,
+      3031,
+      4095
+     ]
+    },
+    {
+     "class": "couch",
+     "confidence": 0.5598,
+     "bbox": [
+      978,
+      2155,
+      4131,
+      3728
+     ]
+    },
+    {
+     "class": "couch",
+     "confidence": 0.4255,
+     "bbox": [
+      982,
+      2153,
+      1900,
+      3655
+     ]
+    },
+    {
+     "class": "dining table",
+     "confidence": 0.3329,
+     "bbox": [
+      3372,
+      3202,
+      5707,
+      4281
+     ]
+    },
+    {
+     "class": "keyboard",
+     "confidence": 0.3124,
+     "bbox": [
+      3923,
+      3685,
+      4453,
+      4283
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.2966,
+     "bbox": [
+      979,
+      2156,
+      1900,
+      3654
+     ]
+    },
+    {
+     "class": "handbag",
+     "confidence": 0.2276,
+     "bbox": [
+      3003,
+      2631,
+      3383,
+      3232
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.1495,
+     "bbox": [
+      2323,
+      2233,
+      2729,
+      2395
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.1318,
+     "bbox": [
+      4105,
+      2116,
+      5251,
+      3389
+     ]
+    },
+    {
+     "class": "dining table",
+     "confidence": 0.1021,
+     "bbox": [
+      4612,
+      3431,
+      5708,
+      4281
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.081,
+     "bbox": [
+      1645,
+      3535,
+      3342,
+      4282
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.0608,
+     "bbox": [
+      3026,
+      2780,
+      4120,
+      3637
+     ]
+    }
+   ]
+  },
+  {
+   "photoId": "IMG_1038",
+   "width": 4284,
+   "height": 5712,
+   "detections": [
+    {
+     "class": "laptop",
+     "confidence": 0.9501,
+     "bbox": [
+      1617,
+      2845,
+      2464,
+      3724
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.7318,
+     "bbox": [
+      965,
+      3458,
+      2461,
+      5711
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.5273,
+     "bbox": [
+      818,
+      3011,
+      933,
+      3310
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.4919,
+     "bbox": [
+      968,
+      3013,
+      1065,
+      3318
+     ]
+    },
+    {
+     "class": "clock",
+     "confidence": 0.4823,
+     "bbox": [
+      3294,
+      127,
+      3411,
+      263
+     ]
+    },
+    {
+     "class": "refrigerator",
+     "confidence": 0.4598,
+     "bbox": [
+      1,
+      594,
+      886,
+      4744
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.3093,
+     "bbox": [
+      1061,
+      3089,
+      1157,
+      3316
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.2185,
+     "bbox": [
+      785,
+      2555,
+      1256,
+      2630
+     ]
+    },
+    {
+     "class": "dining table",
+     "confidence": 0.2085,
+     "bbox": [
+      765,
+      3170,
+      3057,
+      4424
+     ]
+    },
+    {
+     "class": "cup",
+     "confidence": 0.1988,
+     "bbox": [
+      2421,
+      3188,
+      2674,
+      3430
+     ]
+    },
+    {
+     "class": "keyboard",
+     "confidence": 0.165,
+     "bbox": [
+      1697,
+      3295,
+      2362,
+      3540
+     ]
+    },
+    {
+     "class": "couch",
+     "confidence": 0.1488,
+     "bbox": [
+      1,
+      4819,
+      155,
+      5708
+     ]
+    },
+    {
+     "class": "umbrella",
+     "confidence": 0.1317,
+     "bbox": [
+      1,
+      2,
+      205,
+      687
+     ]
+    },
+    {
+     "class": "mouse",
+     "confidence": 0.1265,
+     "bbox": [
+      1587,
+      3317,
+      1709,
+      3540
+     ]
+    },
+    {
+     "class": "laptop",
+     "confidence": 0.1199,
+     "bbox": [
+      877,
+      2136,
+      1279,
+      2413
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.1178,
+     "bbox": [
+      826,
+      2518,
+      1285,
+      2566
+     ]
+    },
+    {
+     "class": "person",
+     "confidence": 0.112,
+     "bbox": [
+      2170,
+      1704,
+      2317,
+      1936
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.0993,
+     "bbox": [
+      1,
+      4870,
+      155,
+      5707
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.0912,
+     "bbox": [
+      849,
+      2418,
+      1280,
+      2508
+     ]
+    },
+    {
+     "class": "handbag",
+     "confidence": 0.0903,
+     "bbox": [
+      2450,
+      2549,
+      2797,
+      3214
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.081,
+     "bbox": [
+      842,
+      2468,
+      1285,
+      2534
+     ]
+    },
+    {
+     "class": "handbag",
+     "confidence": 0.0788,
+     "bbox": [
+      3234,
+      1283,
+      3616,
+      3073
+     ]
+    },
+    {
+     "class": "scissors",
+     "confidence": 0.0709,
+     "bbox": [
+      1251,
+      2881,
+      1366,
+      3000
+     ]
+    },
+    {
+     "class": "scissors",
+     "confidence": 0.069,
+     "bbox": [
+      1366,
+      2886,
+      1455,
+      3051
+     ]
+    },
+    {
+     "class": "clock",
+     "confidence": 0.0626,
+     "bbox": [
+      3227,
+      89,
+      3412,
+      317
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.0617,
+     "bbox": [
+      2325,
+      3023,
+      2402,
+      3178
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.0591,
+     "bbox": [
+      1559,
+      2926,
+      1657,
+      3269
+     ]
+    },
+    {
+     "class": "cup",
+     "confidence": 0.0545,
+     "bbox": [
+      1244,
+      2980,
+      1375,
+      3212
+     ]
+    }
+   ]
+  },
+  {
+   "photoId": "IMG_1040",
+   "width": 5712,
+   "height": 4284,
+   "detections": [
+    {
+     "class": "bed",
+     "confidence": 0.9164,
+     "bbox": [
+      2269,
+      2322,
+      5514,
+      4068
+     ]
+    },
+    {
+     "class": "suitcase",
+     "confidence": 0.8427,
+     "bbox": [
+      1123,
+      2336,
+      2100,
+      2713
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.5817,
+     "bbox": [
+      3,
+      3286,
+      1806,
+      4281
+     ]
+    },
+    {
+     "class": "remote",
+     "confidence": 0.513,
+     "bbox": [
+      3085,
+      3986,
+      3499,
+      4201
+     ]
+    },
+    {
+     "class": "bed",
+     "confidence": 0.3872,
+     "bbox": [
+      4443,
+      2253,
+      5710,
+      3121
+     ]
+    },
+    {
+     "class": "remote",
+     "confidence": 0.3555,
+     "bbox": [
+      3341,
+      4098,
+      3779,
+      4282
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.2608,
+     "bbox": [
+      26,
+      3631,
+      1113,
+      4280
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.1545,
+     "bbox": [
+      1,
+      3284,
+      459,
+      4279
+     ]
+    },
+    {
+     "class": "bed",
+     "confidence": 0.1534,
+     "bbox": [
+      2226,
+      2627,
+      5360,
+      3111
+     ]
+    },
+    {
+     "class": "handbag",
+     "confidence": 0.0838,
+     "bbox": [
+      3101,
+      2515,
+      3452,
+      2698
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.0818,
+     "bbox": [
+      2141,
+      2483,
+      2212,
+      2646
+     ]
+    },
+    {
+     "class": "handbag",
+     "confidence": 0.0755,
+     "bbox": [
+      3342,
+      4102,
+      3783,
+      4282
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.0728,
+     "bbox": [
+      3255,
+      2269,
+      3968,
+      2691
+     ]
+    },
+    {
+     "class": "couch",
+     "confidence": 0.0634,
+     "bbox": [
+      4447,
+      2249,
+      5710,
+      3658
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.0621,
+     "bbox": [
+      2184,
+      2502,
+      2237,
+      2648
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.0594,
+     "bbox": [
+      2092,
+      2487,
+      2167,
+      2646
+     ]
+    },
+    {
+     "class": "bed",
+     "confidence": 0.0522,
+     "bbox": [
+      5168,
+      1998,
+      5708,
+      2684
+     ]
+    }
+   ]
+  },
+  {
+   "photoId": "IMG_1042",
+   "width": 5712,
+   "height": 4284,
+   "detections": [
+    {
+     "class": "chair",
+     "confidence": 0.9351,
+     "bbox": [
+      1556,
+      2142,
+      2495,
+      3703
+     ]
+    },
+    {
+     "class": "bed",
+     "confidence": 0.9025,
+     "bbox": [
+      3452,
+      3255,
+      5708,
+      4281
+     ]
+    },
+    {
+     "class": "suitcase",
+     "confidence": 0.487,
+     "bbox": [
+      4545,
+      2273,
+      5711,
+      2976
+     ]
+    },
+    {
+     "class": "cell phone",
+     "confidence": 0.2878,
+     "bbox": [
+      3626,
+      3861,
+      3921,
+      4206
+     ]
+    },
+    {
+     "class": "remote",
+     "confidence": 0.2699,
+     "bbox": [
+      3623,
+      3859,
+      3922,
+      4205
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.2181,
+     "bbox": [
+      3589,
+      3442,
+      3965,
+      3723
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.0942,
+     "bbox": [
+      4651,
+      2029,
+      5475,
+      2533
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.0876,
+     "bbox": [
+      5429,
+      2880,
+      5710,
+      3020
+     ]
+    },
+    {
+     "class": "bottle",
+     "confidence": 0.0658,
+     "bbox": [
+      4079,
+      3410,
+      4209,
+      3621
+     ]
+    },
+    {
+     "class": "dining table",
+     "confidence": 0.0615,
+     "bbox": [
+      4452,
+      2605,
+      5709,
+      3383
+     ]
+    }
+   ]
+  },
+  {
+   "photoId": "IMG_1043",
+   "width": 5712,
+   "height": 4284,
+   "detections": [
+    {
+     "class": "chair",
+     "confidence": 0.9345,
+     "bbox": [
+      785,
+      2335,
+      1895,
+      4022
+     ]
+    },
+    {
+     "class": "bed",
+     "confidence": 0.9079,
+     "bbox": [
+      2836,
+      2506,
+      5706,
+      4280
+     ]
+    },
+    {
+     "class": "book",
+     "confidence": 0.3819,
+     "bbox": [
+      3121,
+      2888,
+      3443,
+      3052
+     ]
+    },
+    {
+     "class": "suitcase",
+     "confidence": 0.2935,
+     "bbox": [
+      0,
+      4150,
+      764,
+      4282
+     ]
+    },
+    {
+     "class": "suitcase",
+     "confidence": 0.2532,
+     "bbox": [
+      50,
+      3345,
+      953,
+      4266
+     ]
+    },
+    {
+     "class": "skis",
+     "confidence": 0.1917,
+     "bbox": [
+      4024,
+      290,
+      5550,
+      559
+     ]
+    },
+    {
+     "class": "clock",
+     "confidence": 0.0989,
+     "bbox": [
+      807,
+      386,
+      980,
+      561
+     ]
+    },
+    {
+     "class": "suitcase",
+     "confidence": 0.0834,
+     "bbox": [
+      2811,
+      2125,
+      3576,
+      2512
+     ]
+    },
+    {
+     "class": "couch",
+     "confidence": 0.0765,
+     "bbox": [
+      4696,
+      2483,
+      5630,
+      3161
+     ]
+    },
+    {
+     "class": "chair",
+     "confidence": 0.0613,
+     "bbox": [
+      3016,
+      1949,
+      3469,
+      2246
+     ]
+    },
+    {
+     "class": "handbag",
+     "confidence": 0.0579,
+     "bbox": [
+      3456,
+      2726,
+      4051,
+      3022
+     ]
+    },
+    {
+     "class": "remote",
+     "confidence": 0.0566,
+     "bbox": [
+      3044,
+      3729,
+      3420,
+      3907
+     ]
+    },
+    {
+     "class": "remote",
+     "confidence": 0.054,
+     "bbox": [
+      3149,
+      3837,
+      3323,
+      4136
+     ]
+    }
+   ]
+  }
+ ]
+}
